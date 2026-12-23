@@ -1,0 +1,21 @@
+python-dotenv
+pandas
+numpy
+scikit-learn
+pymongo
+certifi
+PyYAML
+scipy
+matplotlib
+seaborn
+ipykernel
+xgboost
+lightgbm
+mlflow
+fastapi
+uvicorn
+python-multipart
+jinja2
+boto3
+pytest
+-e .
